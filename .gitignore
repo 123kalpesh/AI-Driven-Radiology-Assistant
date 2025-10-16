@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database files
+Database.db
+
+# User-uploaded files and generated reports
+static/uploads/
+RAG Data/
+
+# Large model files (consider using Git LFS for these)
+Modal/breast_cancer.keras
+
+# IDE configuration files
+.idea/
+
+# Virtual environment
+venv/
+env/
+*.env
